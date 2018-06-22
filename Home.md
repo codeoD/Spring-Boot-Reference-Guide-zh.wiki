@@ -20,7 +20,7 @@
 
 7. [高级主题]()
 
-#### [II. 入门](./Getting-Started)
+#### [II. 入门](./02-Getting-Started)
 
 8. [介绍Spring Boot]()
 
@@ -32,7 +32,7 @@
 
 12. [下一步阅读什么]()
 
-#### [III. 使用Spring Boot](./03 Using Spring Boot)
+#### [III. 使用Spring Boot](./03-Using-Spring-Boot)
 
 13. [构建系统]()
 
