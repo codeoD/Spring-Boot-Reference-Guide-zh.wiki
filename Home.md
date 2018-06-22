@@ -108,7 +108,7 @@
 
 48. <a href="">下一步阅读什么</a>
 
-#### <a href="">Spring Boot Actuator: Production-ready features</a>
+#### <a href="./05-Spring-Boot-Actuator:-Production-ready-features">Spring Boot Actuator: Production-ready features</a>
 
 49. <a href="">Enabling Production-ready Features</a>
 
@@ -132,7 +132,7 @@
 
 59. <a href="">下一步阅读什么</a>
 
-#### <a href="">VI. 部署Spring Boot应用</a>
+#### <a href="./06-Deploying-Spring-Boot-Applications">VI. 部署Spring Boot应用</a>
 
 60. <a href="">部署到云端</a>
 
@@ -140,7 +140,7 @@
 
 62. <a href="">下一步阅读什么</a>
 
-#### <a href="">VII. Spring Boot CLI</a>
+#### <a href="./07-Spring-Boot-CLI">VII. Spring Boot CLI</a>
 
 63. <a href="">安装CLI</a>
 
@@ -152,7 +152,7 @@
 
 67. <a href="">下一步阅读什么</a>
 
-#### <a href="">VIII. 构建工具插件</a>
+#### <a href="./08-Build-tool-plugins">VIII. 构建工具插件</a>
 
 68. <a href="">Spring Boot Maven插件</a>
 
@@ -164,7 +164,7 @@
 
 72. <a href="">下一步阅读什么</a>
 
-#### <a href="">IX. “How-to”指南</a>
+#### <a href="./09-‘How-to’-guides">IX. “How-to”指南</a>
 
 73. <a href="">Spring Boot 应用</a>
 
@@ -196,4 +196,4 @@
 
 87. <a href="">传统的部署</a>
 
-#### <a href="">X. 附录</a>
+#### <a href="./10-Appendices">X. 附录</a>
