@@ -20,7 +20,7 @@
 
 7. [高级主题]()
 
-#### [II. 入门]()
+#### [II. 入门](./Getting-Started)
 
 8. [介绍Spring Boot]()
 
