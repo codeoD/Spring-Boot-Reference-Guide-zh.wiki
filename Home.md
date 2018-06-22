@@ -54,7 +54,7 @@
 
 22. <a href="">下一步阅读什么</a>
 
-#### <a href="">IV. Spring Boot 特性</a>
+#### <a href="./04-Spring-Boot-features">IV. Spring Boot 特性</a>
 
 23. <a href="">SpringApplication</a>
 
