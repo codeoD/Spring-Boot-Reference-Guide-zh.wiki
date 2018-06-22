@@ -4,7 +4,7 @@
 
 **内容表格**
 
-#### [I. Spring Boot 文档](../blob/master/I.md)
+#### [I. Spring Boot 文档](./Spring-Boot-Documentation)
 
 1. <a href="/#sp1">关于本文档</a>
 
