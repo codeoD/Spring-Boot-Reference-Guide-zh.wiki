@@ -6,7 +6,7 @@
 
 #### [I. Spring Boot 文档](./01-Spring-Boot-Documentation)
 
-1. <a href="/#sp1">关于本文档</a>
+1. <a href="/master/01.md">关于本文档</a>
 
 2. [获取帮助]()
 
