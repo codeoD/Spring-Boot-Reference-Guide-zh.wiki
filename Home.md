@@ -62,9 +62,9 @@
 
 25. <a href="">Profiles</a>
 
-26. <a href="">日志</a>
+26. <a href="../blob/master/26.md">日志</a>
 
-27. <a href="">开发 web 应用</a>
+27. <a href="../blob/master/27.md">开发 web 应用</a>
 
 28. <a href="">安全</a>
 
