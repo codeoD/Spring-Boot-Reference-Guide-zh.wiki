@@ -56,57 +56,57 @@
 
 #### <a href="./04-Spring-Boot-features">IV. Spring Boot 特性</a>
 
-23. <a href="">SpringApplication</a>
+23. <a href="../blob/master/23.md">SpringApplication</a>
 
-24. <a href="">外部化配置</a>
+24. <a href="../blob/master/24.md">外部化配置</a>
 
-25. <a href="">Profiles</a>
+25. <a href="../blob/master/25.md">Profiles</a>
 
 26. <a href="../blob/master/26.md">日志</a>
 
 27. <a href="../blob/master/27.md">开发 web 应用</a>
 
-28. <a href="">安全</a>
+28. <a href="../blob/master/28.md">安全</a>
 
-29. <a href="">使用SQL数据库</a>
+29. <a href="../blob/master/29.md">使用SQL数据库</a>
 
-30. <a href="">使用NoSQL技术</a>
+30. <a href="../blob/master/30.md">使用NoSQL技术</a>
 
-31. <a href="">缓存</a>
+31. <a href="../blob/master/31.md">缓存</a>
 
-32. <a href="">消息</a>
+32. <a href="../blob/master/32.md">消息</a>
 
-33. <a href="">用<code>RestTemplate</code>调用REST服务</a>
+33. <a href="../blob/master/33.md">用<code>RestTemplate</code>调用REST服务</a>
 
-34. <a href="">用<code>WebClient</code>调用REST服务</a>
+34. <a href="../blob/master/34.md">用<code>WebClient</code>调用REST服务</a>
 
-35. <a href="">验证</a>
+35. <a href="../blob/master/35.md">验证</a>
 
-36. <a href="">发送Email</a>
+36. <a href="../blob/master/36.md">发送Email</a>
 
-37. <a href="">用JTA分发事务</a>
+37. <a href="../blob/master/37.md">用JTA分发事务</a>
 
-38. <a href="">Hazelcast</a>
+38. <a href="../blob/master/38.md">Hazelcast</a>
 
-39. <a href="">Quartz调度</a>
+39. <a href="../blob/master/39.md">Quartz调度</a>
 
-40. <a href="">Spring 整合</a>
+40. <a href="../blob/master/40.md">Spring 整合</a>
 
-41. <a href="">Spring Session</a>
+41. <a href="../blob/master/41.md">Spring Session</a>
 
-42. <a href="">基于JMX监控和管理</a>
+42. <a href="../blob/master/42.md">基于JMX监控和管理</a>
 
-43. <a href="">测试</a>
+43. <a href="../blob/master/43.md">测试</a>
 
-44. <a href="">WebSockets</a>
+44. <a href="../blob/master/44.md">WebSockets</a>
 
-45. <a href="">WebService</a>
+45. <a href="../blob/master/45.md">WebService</a>
 
-46. <a href="">创建自动配置</a>
+46. <a href="../blob/master/46.md">创建自动配置</a>
 
-47. <a href="">Kotlin支持</a>
+47. <a href="../blob/master/47.md">Kotlin支持</a>
 
-48. <a href="">下一步阅读什么</a>
+48. <a href="../blob/master/48.md">下一步阅读什么</a>
 
 #### <a href="./05-Spring-Boot-Actuator:-Production-ready-features">Spring Boot Actuator: Production-ready features</a>
 
@@ -178,7 +178,7 @@
 
 78. <a href="">日志</a>
 
-79. <a href="">数据访问</a>
+79. <a href="../blob/master/79.md">数据访问</a>
 
 80. <a href="">数据库初始化</a>
 
@@ -190,10 +190,10 @@
 
 84. <a href="">安全</a>
 
-85. <a href="">热交换</a>
+85. <a href="../blob/master/85.md">热交换</a>
 
 86. <a href="">构建</a>
 
-87. <a href="">传统的部署</a>
+87. <a href="../blob/master/87.md">传统的部署</a>
 
 #### <a href="./10-Appendices">X. 附录</a>
